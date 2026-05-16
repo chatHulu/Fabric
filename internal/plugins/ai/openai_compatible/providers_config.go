@@ -234,7 +234,7 @@ var ProviderMap = map[string]ProviderConfig{
 	},
 	"DeepSeek": {
 		Name:                "DeepSeek",
-		BaseURL:             "https://api.deepseek.com",
+		BaseURL:             "https://api.deepseek.com/v1",
 		ImplementsResponses: false,
 	},
 	"GitHub": {
